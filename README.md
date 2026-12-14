@@ -81,7 +81,7 @@ Moments:
 | Quantity | Expression |
 |---|---|
 | Mean ISI | $\langle T\rangle = \dfrac{\Delta}{\mu}$ |
-| Variance of ISI | $\operatorname{Var}(T) = \dfrac{\Delta\,\sigma^{2}}{\mu^{3}}$ |
+| Variance of ISI | $\mathrm{Var}(T) = \dfrac{\Delta\,\sigma^{2}}{\mu^{3}}$ |
 | Coefficient of variation | $\mathrm{CV} = \dfrac{\sigma}{\sqrt{\mu\Delta}}$ |
 | Mean firing rate | $r = \dfrac{\mu}{\Delta}$ |
 | Fano factor (long counting window) | $F \to \mathrm{CV}^{2} = \dfrac{\sigma^{2}}{\mu\Delta}$ |
