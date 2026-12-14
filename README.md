@@ -88,7 +88,7 @@ Moments:
 
 The last row is a standard property of renewal processes: for long windows the Fano factor of the spike count approaches the squared CV of the ISIs.
 
-> **Note:** derivations are in [`docs/derivations.md`](docs/derivations.md) *(add your own working here; deriving it yourself is the point)*.
+> **Note:** derivations are in [`docs/derivations.md`](docs/derivations.md).
 
 ---
 
