@@ -268,7 +268,6 @@ pytest -v
 - Kloeden, P. E., & Platen, E. (1992). *Numerical Solution of Stochastic Differential Equations.* Springer.
 - Folks, J. L., & Chhikara, R. S. (1978). The inverse Gaussian distribution and its statistical application: a review. *Journal of the Royal Statistical Society B*, 40(3), 263-289.
 
-*(Verify each reference and add any papers you actually use.)*
 
 ---
 
