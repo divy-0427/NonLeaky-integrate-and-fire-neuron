@@ -135,19 +135,37 @@ Random numbers come from `numpy.random.default_rng(seed)`. Every figure in this 
 
 Each experiment has a script in `experiments/` that saves its figure to `figures/`.
 
-| # | Experiment | Figure |
-|---|---|---|
-| 1 | Sample voltage traces with threshold and reset marked, for low and high noise | `figures/01_traces.png` |
-| 2 | ISI histogram with the analytic inverse-Gaussian density overlaid | `figures/02_isi_hist.png` |
-| 3 | Mean ISI, CV, and firing rate versus drift $\mu$: simulation versus theory | `figures/03_sweep_mu.png` |
-| 4 | Effect of noise $\sigma$ at fixed $\mu$: regular to irregular firing | `figures/04_sweep_sigma.png` |
-| 5 | Time-step convergence: bias in mean ISI versus $\delta t$ (with and without bridge correction) | `figures/05_dt_convergence.png` |
-| 6 | Monte Carlo error versus number of trials $N$ (log-log, expected slope $-1/2$) | `figures/06_mc_error.png` |
-| 7 | Fano factor of spike counts versus window length, approaching $\mathrm{CV}^2$ | `figures/07_fano.png` |
-| 8 | Q-Q plot or KS test of simulated ISIs against the inverse Gaussian | `figures/08_qq.png` |
+### 1. Sample Voltage Traces
+![Sample voltage traces](figures/01_traces.png)
+*Sample voltage traces with threshold and reset marked, for low and high noise.*
 
-*(Replace the table with embedded images once the figures exist, for example `![ISI histogram](figures/02_isi_hist.png)`, each with a short caption.)*
+### 2. ISI Histogram vs. Analytic Density
+![ISI histogram](figures/02_isi_hist.png)
+*ISI histogram with the analytic inverse-Gaussian density overlaid.*
 
+### 3. Drift Sweep ($\mu$)
+![Drift sweep](figures/03_sweep_mu.png)
+*Mean ISI, CV, and firing rate versus drift $\mu$: simulation versus theory.*
+
+### 4. Noise Sweep ($\sigma$)
+![Noise sweep](figures/04_sweep_sigma.png)
+*Effect of noise $\sigma$ at fixed $\mu$: regular to irregular firing.*
+
+### 5. Time-Step Convergence ($\delta t$)
+![Time-step convergence](figures/05_dt_convergence.png)
+*Time-step convergence: bias in mean ISI versus $\delta t$ (with and without bridge correction).*
+
+### 6. Monte Carlo Error Scaling
+![Monte Carlo error](figures/06_mc_error.png)
+*Monte Carlo error versus number of trials $N$ (log-log, expected slope $-1/2$).*
+
+### 7. Fano Factor
+![Fano factor](figures/07_fano.png)
+*Fano factor of spike counts versus window length, approaching $\text{CV}^2$.*
+
+### 8. Goodness-of-Fit (Q-Q / KS Test)
+![Q-Q plot](figures/08_qq.png)
+*Q-Q plot or KS test of simulated ISIs against the inverse Gaussian.*
 ---
 
 ## Results
